@@ -1,0 +1,17 @@
+/* Parallax Section Styles */
+.parallax-section {
+  will-change: transform;
+}
+
+/* Smooth parallax effect */
+@media (prefers-reduced-motion: no-preference) {
+  .parallax-section {
+    transition: transform 0.1s ease-out;
+  }
+}
+
+@media (max-width: 768px) {
+  .parallax-section {
+    will-change: auto;
+  }
+}
