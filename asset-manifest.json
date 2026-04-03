@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Kushil_Ecom/static/css/main.6244a0ca.css",
+    "main.js": "/Kushil_Ecom/static/js/main.035e5474.js",
+    "index.html": "/Kushil_Ecom/index.html",
+    "main.6244a0ca.css.map": "/Kushil_Ecom/static/css/main.6244a0ca.css.map",
+    "main.035e5474.js.map": "/Kushil_Ecom/static/js/main.035e5474.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6244a0ca.css",
+    "static/js/main.035e5474.js"
+  ]
+}

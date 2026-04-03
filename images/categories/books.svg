@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="24" fill="#EDE9FE"/>
+  <g transform="translate(25, 22)">
+    <!-- Stack of books -->
+    <rect x="5" y="50" width="60" height="12" rx="2" fill="#7C3AED" opacity="0.9"/>
+    <rect x="8" y="38" width="54" height="12" rx="2" fill="#8B5CF6" opacity="0.85"/>
+    <rect x="3" y="26" width="64" height="12" rx="2" fill="#A78BFA" opacity="0.8"/>
+    <!-- Open book on top -->
+    <path d="M35 8 C35 8 15 12 10 22 L10 28 C15 18 35 14 35 14 Z" fill="#7C3AED"/>
+    <path d="M35 8 C35 8 55 12 60 22 L60 28 C55 18 35 14 35 14 Z" fill="#8B5CF6"/>
+    <!-- Page lines -->
+    <line x1="16" y1="20" x2="30" y2="16" stroke="white" stroke-width="1" opacity="0.5"/>
+    <line x1="40" y1="16" x2="54" y2="20" stroke="white" stroke-width="1" opacity="0.5"/>
+    <!-- Spine details -->
+    <line x1="15" y1="54" x2="55" y2="54" stroke="white" stroke-width="0.8" opacity="0.3"/>
+    <line x1="18" y1="42" x2="52" y2="42" stroke="white" stroke-width="0.8" opacity="0.3"/>
+  </g>
+</svg>
